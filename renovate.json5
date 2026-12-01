@@ -44,6 +44,11 @@
       minimumReleaseAge: null,
     },
     {
+      description: "Digest updates can come without a release timestamp (anthropics/claude-code-action did), which timestamp-required would hold forever. Raise those with a warning; digests that have a timestamp still wait minimumReleaseAge",
+      matchUpdateTypes: ["digest"],
+      minimumReleaseAgeBehaviour: "timestamp-optional",
+    },
+    {
       description: "Keep devDependencies ranges like dependencies instead of pinning them (overrides :pinDevDependencies)",
       matchDepTypes: ["devDependencies"],
       rangeStrategy: "auto",
