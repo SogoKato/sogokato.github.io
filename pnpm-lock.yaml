@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@huggingface/transformers':
         specifier: 4.3.2
-        version: 4.3.2(@types/node@26.6.11)
+        version: 4.3.2(@types/node@26.6.12)
       '@next/third-parties':
         specifier: 16.5.1
-        version: 16.5.1(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@noroch/like-widget':
         specifier: ^1.0.2
         version: 1.0.2
@@ -31,10 +31,10 @@ importers:
         version: 4.18.1
       next:
         specifier: 16.5.1
-        version: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-sitemap:
         specifier: ^4.0.0
-        version: 4.2.3(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        version: 4.2.3(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react:
         specifier: ^19.2.3
         version: 19.3.1
@@ -62,10 +62,10 @@ importers:
         version: 2.38.2
       '@langchain/core':
         specifier: ^1.2.5
-        version: 1.5.2(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))
+        version: 1.5.4(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))
       '@langchain/openai':
         specifier: ^1.5.6
-        version: 1.8.6(@langchain/core@1.5.2(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7)))(google-auth-library@11.3.4)(undici@6.29.1)
+        version: 1.8.8(@langchain/core@1.5.4(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7)))(google-auth-library@11.3.4)(undici@6.29.1)
       '@tailwindcss/line-clamp':
         specifier: ^0.4.4
         version: 0.4.4(tailwindcss@4.3.5)
@@ -76,8 +76,8 @@ importers:
         specifier: ^4.17.23
         version: 4.17.28
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.0
         version: 19.3.3
@@ -629,15 +629,15 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@langchain/core@1.5.2':
-    resolution: {integrity: sha512-qWVSMSnLu/7VQP0vqGCO+rj62LYONOZw1Yhy7pfN7WTOhyx827FSANvexFYQs64Cq8j2dQg8GiGHcBKpnrrB2w==}
+  '@langchain/core@1.5.4':
+    resolution: {integrity: sha512-q2uxvUAa0jI/P7keD2jD+3862D34hQJca4nSYT2/hlobNsp9aW3yGsqhYUCq8QjmbVN1bwrb89JZOsXOMNh7og==}
     engines: {node: '>=20'}
 
-  '@langchain/openai@1.8.6':
-    resolution: {integrity: sha512-Z1/UuKzrTF4F2gSDSjembR0+LT+UtRF1wnaEf6w0cGyfNwhpcZs59lN8txHf76UcsVnvm7FAf0ym0KltmPy8mg==}
+  '@langchain/openai@1.8.8':
+    resolution: {integrity: sha512-CtExSqsZlGMunFaPlLA9uraXRRsahSmbKJkAa8X7LIrWz/nlH8OyfWobaISp7c3GsksjypfopZ4HYBGTKJHPfg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@langchain/core': ^1.5.1
+      '@langchain/core': ^1.5.4
 
   '@next/env@13.5.11':
     resolution: {integrity: sha512-fbb2C7HChgM7CemdCY+y3N1n8pcTKdqtQLbC7/EQtPdLvlMUT9JX/dBYl8MMZAtYG4uVMyPFHXckb68q/NRwqg==}
@@ -959,8 +959,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/prismjs@1.26.6':
     resolution: {integrity: sha512-vqlvI7qlMvcCBbVe0AKAb4f97//Hy0EBTaiW8AalRnG/xAN5zOiWWyrNqNXeq8+KAuvRewjCVY1+IPxk4RdNYw==}
@@ -3288,13 +3288,13 @@ snapshots:
 
   '@huggingface/tokenizers@0.2.0': {}
 
-  '@huggingface/transformers@4.3.2(@types/node@26.6.11)':
+  '@huggingface/transformers@4.3.2(@types/node@26.6.12)':
     dependencies:
       '@huggingface/jinja': 0.5.13
       '@huggingface/tokenizers': 0.2.0
       onnxruntime-node: 1.30.0
       onnxruntime-web: 1.31.0-dev.20260914-8d85527a0
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@types/node'
 
@@ -3449,7 +3449,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@langchain/core@1.5.2(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))':
+  '@langchain/core@1.5.4(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))':
     dependencies:
       '@cfworker/json-schema': 4.1.7
       '@standard-schema/spec': 1.1.0
@@ -3465,9 +3465,9 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/openai@1.8.6(@langchain/core@1.5.2(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7)))(google-auth-library@11.3.4)(undici@6.29.1)':
+  '@langchain/openai@1.8.8(@langchain/core@1.5.4(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7)))(google-auth-library@11.3.4)(undici@6.29.1)':
     dependencies:
-      '@langchain/core': 1.5.2(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))
+      '@langchain/core': 1.5.4(openai@7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7))
       js-tiktoken: 1.0.21
       openai: 7.65.0(google-auth-library@11.3.4)(undici@6.29.1)(zod@4.6.7)
       zod: 4.6.7
@@ -3561,9 +3561,9 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.1':
     optional: true
 
-  '@next/third-parties@16.5.1(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@next/third-parties@16.5.1(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      next: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       third-party-capital: 1.0.20
 
@@ -3715,7 +3715,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -5553,15 +5553,15 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next-sitemap@4.2.3(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+  next-sitemap@4.2.3(next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
       '@corex/deepmerge': 4.0.43
       '@next/env': 13.5.11
       fast-glob: 3.3.3
       minimist: 1.2.8
-      next: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.1(@babel/core@7.29.16)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.1
       '@next/safe-image-optimization': 0.0.5
@@ -5581,7 +5581,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.1
       '@next/swc-win32-arm64-msvc': 16.5.1
       '@next/swc-win32-x64-msvc': 16.5.1
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
       - '@next/safe-image-optimization-wasm32'
@@ -5777,7 +5777,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.2
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       long: 5.3.2
 
   punycode@2.3.1: {}
@@ -5972,7 +5972,7 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
 
-  sharp@0.35.6(@types/node@26.6.11):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -6003,7 +6003,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   shebang-command@2.0.0:
     dependencies:
