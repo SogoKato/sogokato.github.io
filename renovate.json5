@@ -21,9 +21,12 @@
   commitMessagePrefix: "⬆️",
 
   schedule: ["* 0-11 * * 1"],
+  // Weekly, like the other updates. With pnpm, a vulnerable transitive dependency that its parents' ranges
+  // already allow is fixed only when the lock file is regenerated: vulnerabilityAlerts does not patch
+  // pnpm-lock.yaml. Monthly left minimatch (GHSA-3924-r96c-gp9w) open for weeks.
   lockFileMaintenance: {
     enabled: true,
-    schedule: ["* 0-11 1 * *"],
+    schedule: ["* 0-11 * * 1"],
   },
 
   minimumReleaseAge: "3 days",
