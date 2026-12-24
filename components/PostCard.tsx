@@ -6,6 +6,7 @@ import ReactMarkdown from "react-markdown";
 import rehypeRaw from "rehype-raw";
 import remarkGfm from "remark-gfm";
 import Pre from "./CodeBlock";
+import PostLink from "./PostLink";
 import Tags from "./Tags";
 import { type Post } from "../types/post";
 import remarkCallout from "../utils/callout";
@@ -49,7 +50,7 @@ const PostCard: React.FC<PostCardProps> = ({
           <ReactMarkdown
             remarkPlugins={[remarkGfm, remarkCallout]}
             rehypePlugins={[rehypeRaw]}
-            components={{ pre: Pre }}
+            components={{ pre: Pre, a: PostLink }}
           >
             {post.content}
           </ReactMarkdown>
