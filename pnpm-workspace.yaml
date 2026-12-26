@@ -3,3 +3,5 @@ allowBuilds:
   onnxruntime-node: false
   protobufjs: false
   unrs-resolver: false
+overrides:
+  postcss-selector-parser@<6.1.6: ^6.1.6
