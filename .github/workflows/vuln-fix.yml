@@ -1,0 +1,66 @@
+name: vuln-fix
+
+# Opens a PR for each vulnerable package in the Dependabot alerts, and rebuilds those PRs when main
+# moves on. It never merges. The tool itself is in the private repository SogoKato/vuln-fix.
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # A new alert cannot start a workflow, so look once a day (6:17 JST)
+    - cron: "17 21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: Do not push, change PRs or start Claude
+        type: boolean
+        default: false
+
+# The default token is not used: CI on the PRs it opens would wait for approval
+permissions: {}
+
+# Never rebuild the same branch twice at once. If main moves on while a run waits, only the newest runs
+concurrency:
+  group: vuln-fix
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Get a token for this repository
+        id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.VULN_FIX_APP_CLIENT_ID }}
+          private-key: ${{ secrets.VULN_FIX_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-vulnerability-alerts: read
+
+      - name: Get a token to read vuln-fix
+        id: tool
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.VULN_FIX_APP_CLIENT_ID }}
+          private-key: ${{ secrets.VULN_FIX_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: vuln-fix
+          permission-contents: read
+
+      - name: Checkout vuln-fix
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: ${{ github.repository_owner }}/vuln-fix
+          token: ${{ steps.tool.outputs.token }}
+          path: vuln-fix
+          persist-credentials: false
+
+      - name: Run vuln-fix
+        uses: ./vuln-fix
+        with:
+          github-token: ${{ steps.app.outputs.token }}
+          app-slug: ${{ steps.app.outputs.app-slug }}
+          claude-code-oauth-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          dry-run: ${{ inputs.dry-run || 'false' }}
